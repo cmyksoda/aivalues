@@ -318,3 +318,13 @@ span.weight-300 {
 .dev_button:hover, .dev_button:focus {
     background: #cccccc;
 }
+footer {
+    margin-top: 16pt;
+}
+footer p {
+    font-size: 14pt;
+    text-align: center;
+}
+footer a {
+    color: inherit;
+}
