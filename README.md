@@ -1,2 +1,2 @@
 # aivalues
-The AIvalues Quiz measures individuals' AI values, including Accelerate, Localhost, Synth, Sentient, P(doom), Cloud, Soul, and Stochastic.
+The AIvalues Quiz measures individuals' values on AI, scoring them between Accelerate and P(doom), Localhost and Cloud, Synth and Soul, and Sentient and Stochastic.
