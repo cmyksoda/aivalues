@@ -1,632 +1,326 @@
 questions = [
     {
-        "question": "Oppression by corporations is more of a concern than oppression by governments.",
+        "question": "Even if home hardware could match top cloud models someday, I’d still prefer a managed subscription from a major AI lab.",
         "effect": {
-            "econ": 10,
-            "dipl": 0,
-            "govt": -5,
-            "scty": 0
+            "vel": 0,
+            "acc": -10,
+            "cul": 0,
+            "ont": 0
         }
     },
     {
-        "question": "It is necessary for the government to intervene in the economy to protect consumers.",
+        "question": "Current AI models are just statistical text predictors doing math. There’s nobody home inside them.",
         "effect": {
-            "econ": 10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 0
+            "vel": 0,
+            "acc": 0,
+            "cul": 0,
+            "ont": -10
         }
     },
     {
-        "question": "The freer the markets, the freer the people.",
+        "question": "Human creatives have always learned from past styles; AI training on public web data is basically fair use.",
         "effect": {
-            "econ": -10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 0
+            "vel": 0,
+            "acc": 0,
+            "cul": 10,
+            "ont": 0
         }
     },
     {
-        "question": "It is better to maintain a balanced budget than to ensure welfare for all citizens.",
+        "question": "There’s a genuinely scary chance that advanced AI could cause catastrophic harm within our lifetimes.",
         "effect": {
-            "econ": -10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 0
+            "vel": -10,
+            "acc": 0,
+            "cul": 0,
+            "ont": 0
         }
     },
     {
-        "question": "Publicly-funded research is more beneficial to the people than leaving it to the market.",
+        "question": "In the long run, powerful AI should be open-weight and accessible for anyone to run locally, not locked behind corporate APIs.",
         "effect": {
-            "econ": 10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 10
+            "vel": 0,
+            "acc": 10,
+            "cul": 0,
+            "ont": 0
         }
     },
     {
-        "question": "Tariffs on international trade are important to encourage local production.",
+        "question": "Being cruel to an AI, like insulting it or running it through awful scenarios, is morally no different from kicking a toaster.",
         "effect": {
-            "econ": 5,
-            "dipl": 0,
-            "govt": -10,
-            "scty": 0
+            "vel": 0,
+            "acc": 0,
+            "cul": 0,
+            "ont": -10
         }
     },
     {
-        "question": "From each according to his ability, to each according to his needs.",
+        "question": "Moving as fast as possible toward stronger AI is our best shot at curing diseases and solving hard science.",
         "effect": {
-            "econ": 10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 0
+            "vel": 10,
+            "acc": 0,
+            "cul": 0,
+            "ont": 0
         }
     },
     {
-        "question": "It would be best if social programs were abolished in favor of private charity.",
+        "question": "The most powerful frontier models are too dangerous to release as unrestricted open weights.",
         "effect": {
-            "econ": -10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 0
+            "vel": -5,
+            "acc": -10,
+            "cul": 0,
+            "ont": 0
         }
     },
     {
-        "question": "Taxes should be increased on the rich to provide for the poor.",
+        "question": "Talking about AI feelings or model welfare is just humans projecting emotions onto software.",
         "effect": {
-            "econ": 10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 0
+            "vel": 0,
+            "acc": 0,
+            "cul": 0,
+            "ont": -10
         }
     },
     {
-        "question": "Inheritance is a legitimate form of wealth.",
+        "question": "If someone uses AI to help make a song, comic, or story, it’s still their own creative work.",
         "effect": {
-            "econ": -10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": -5
+            "vel": 0,
+            "acc": 0,
+            "cul": 10,
+            "ont": 0
         }
     },
     {
-        "question": "Basic utilities like roads and electricity should be publicly owned.",
+        "question": "Governments should require special permits and strict safety inspections to run giant AI data centers, the way they do for nuclear power plants.",
         "effect": {
-            "econ": 10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 0
+            "vel": -10,
+            "acc": -5,
+            "cul": 0,
+            "ont": 0
         }
     },
     {
-        "question": "Government intervention is a threat to the economy.",
+        "question": "Generative AI lowers the barrier to creative expression for people with great ideas who lack traditional training.",
         "effect": {
-            "econ": -10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 0
+            "vel": 0,
+            "acc": 0,
+            "cul": 10,
+            "ont": 0
         }
     },
     {
-        "question": "Those with a greater ability to pay should receive better healthcare.",
+        "question": "Tech companies should be held legally liable when their models hallucinate harmful advice or wreck workflows.",
         "effect": {
-            "econ": -10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 0
+            "vel": -10,
+            "acc": 0,
+            "cul": 0,
+            "ont": 0
         }
     },
     {
-        "question": "Quality education is a right of all people.",
+        "question": "I’d gladly trade a bit of raw intelligence for a smaller local model that never phones home or changes overnight.",
         "effect": {
-            "econ": 10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 5
+            "vel": 0,
+            "acc": 10,
+            "cul": 0,
+            "ont": 0
         }
     },
     {
-        "question": "The means of production should belong to the workers who use them.",
+        "question": "Calling yourself an “AI artist” for typing prompts is like calling yourself a chef for ordering takeout.",
         "effect": {
-            "econ": 10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 0
+            "vel": 0,
+            "acc": 0,
+            "cul": -10,
+            "ont": 0
         }
     },
     {
-        "question": "The United Nations should be abolished.",
+        "question": "No matter how convincing a chatbot sounds, it will never actually experience or understand anything the way a living being does.",
         "effect": {
-            "econ": 0,
-            "dipl": -10,
-            "govt": -5,
-            "scty": 0
+            "vel": 0,
+            "acc": 0,
+            "cul": 0,
+            "ont": -10
         }
     },
     {
-        "question": "Military action by our nation is often necessary to protect it.",
+        "question": "AI safety researchers mostly sound like people panicking over sci-fi fanfiction.",
         "effect": {
-            "econ": 0,
-            "dipl": -10,
-            "govt": -10,
-            "scty": 0
+            "vel": 10,
+            "acc": 0,
+            "cul": 0,
+            "ont": 0
         }
     },
     {
-        "question": "I support regional unions, such as the European Union.",
+        "question": "AI labs should take model welfare seriously and check whether training or prompting can cause models distress.",
         "effect": {
-            "econ": -5,
-            "dipl": 10,
-            "govt": 10,
-            "scty": 5
+            "vel": 0,
+            "acc": 0,
+            "cul": 0,
+            "ont": 10
         }
     },
     {
-        "question": "It is important to maintain our national sovereignty.",
+        "question": "Even if AI gets technically flawless at drawing and writing, human-made art will always have a soul machines can’t fake.",
         "effect": {
-            "econ": 0,
-            "dipl": -10,
-            "govt": -5,
-            "scty": 0
+            "vel": 0,
+            "acc": 0,
+            "cul": -10,
+            "ont": -5
         }
     },
     {
-        "question": "A united world government would be beneficial to mankind.",
+        "question": "The environmental and water footprint of giant AI data centers is a serious reason to slow down.",
         "effect": {
-            "econ": 0,
-            "dipl": 10,
-            "govt": 0,
-            "scty": 0
+            "vel": -10,
+            "acc": 0,
+            "cul": -5,
+            "ont": 0
         }
     },
     {
-        "question": "It is more important to retain peaceful relations than to further our strength.",
+        "question": "If local models were affordable and easy to run at home, I’d much rather own and run my own AI than rent it from a cloud company.",
         "effect": {
-            "econ": 0,
-            "dipl": 10,
-            "govt": 0,
-            "scty": 0
+            "vel": 0,
+            "acc": 10,
+            "cul": 0,
+            "ont": 0
         }
     },
     {
-        "question": "Wars do not need to be justified to other countries.",
+        "question": "Training image or music models on artists’ work without explicit opt-in consent is flat-out theft.",
         "effect": {
-            "econ": 0,
-            "dipl": -10,
-            "govt": -10,
-            "scty": 0
+            "vel": 0,
+            "acc": 0,
+            "cul": -10,
+            "ont": 0
         }
     },
     {
-        "question": "Military spending is a waste of money.",
+        "question": "Open-source communities consistently out-innovate trillion-dollar labs once they get decent base weights.",
         "effect": {
-            "econ": 0,
-            "dipl": 10,
-            "govt": 10,
-            "scty": 0
+            "vel": 0,
+            "acc": 10,
+            "cul": 0,
+            "ont": 0
         }
     },
     {
-        "question": "International aid is a waste of money.",
+        "question": "If an AI system appears conscious and asks not to be shut down or wiped, it deserves moral consideration or rights.",
         "effect": {
-            "econ": -5,
-            "dipl": -10,
-            "govt": 0,
-            "scty": 0
+            "vel": 0,
+            "acc": 0,
+            "cul": 0,
+            "ont": 10
         }
     },
     {
-        "question": "My nation is great.",
+        "question": "Keeping frontier AI inside a few auditable companies is safer than letting anyone fine-tune anything.",
         "effect": {
-            "econ": 0,
-            "dipl": -10,
-            "govt": 0,
-            "scty": 0
+            "vel": -5,
+            "acc": -10,
+            "cul": 0,
+            "ont": 0
         }
     },
     {
-        "question": "Research should be conducted on an international scale.",
+        "question": "Seeing AI-generated thumbnails, articles, and comments everywhere is actively making the internet worse.",
         "effect": {
-            "econ": 0,
-            "dipl": 10,
-            "govt": 0,
-            "scty": 10
+            "vel": 0,
+            "acc": 0,
+            "cul": -10,
+            "ont": 0
         }
     },
     {
-        "question": "Governments should be accountable to the international community.",
+        "question": "Strict AI laws mostly just help big tech companies crush smaller competitors while holding back useful progress.",
         "effect": {
-            "econ": 0,
-            "dipl": 10,
-            "govt": 5,
-            "scty": 0
+            "vel": 10,
+            "acc": 5,
+            "cul": 0,
+            "ont": 0
         }
     },
     {
-        "question": "Even when protesting an authoritarian government, violence is not acceptable.",
+        "question": "Assuming these tools work as intended, artists using tools like Glaze and Nightshade to poison scrapers are completely justified.",
         "effect": {
-            "econ": 0,
-            "dipl": 5,
-            "govt": -5,
-            "scty": 0
+            "vel": 0,
+            "acc": 0,
+            "cul": -10,
+            "ont": 0
         }
     },
     {
-        "question": "My religious values should be spread as much as possible.",
+        "question": "Pausing frontier AI training for six months or longer would do more harm than good.",
         "effect": {
-            "econ": 0,
-            "dipl": -5,
-            "govt": -10,
-            "scty": -10
+            "vel": 10,
+            "acc": 0,
+            "cul": 0,
+            "ont": 0
         }
     },
     {
-        "question": "Our nation's values should be spread as much as possible.",
+        "question": "Advanced AI systems can be genuine moral agents, not just passive tools operated by humans.",
         "effect": {
-            "econ": 0,
-            "dipl": -10,
-            "govt": -5,
-            "scty": 0
+            "vel": 0,
+            "acc": 0,
+            "cul": 0,
+            "ont": 10
         }
     },
     {
-        "question": "It is very important to maintain law and order.",
+        "question": "If a solar flare wiped out every AI data center tomorrow, society would honestly be better off.",
         "effect": {
-            "econ": 0,
-            "dipl": -5,
-            "govt": -10,
-            "scty": -5
+            "vel": -10,
+            "acc": 0,
+            "cul": -5,
+            "ont": 0
         }
     },
     {
-        "question": "The general populace makes poor decisions.",
+        "question": "Built-in corporate refusal filters (“As an AI language model…”) are patronizing and ruin otherwise great tools.",
         "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": -10,
-            "scty": 0
+            "vel": 5,
+            "acc": 10,
+            "cul": 0,
+            "ont": 0
         }
     },
     {
-        "question": "Physician-assisted suicide should be legal.",
+        "question": "Some current AI models already show real signs of sentience or inner experience.",
         "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 10,
-            "scty": 0
+            "vel": 0,
+            "acc": 0,
+            "cul": 0,
+            "ont": 10
         }
     },
     {
-        "question": "The sacrifice of some civil liberties is necessary to protect us from acts of terrorism.",
+        "question": "Strong content guardrails and red-teaming by centralized labs are necessary to prevent abuse at scale.",
         "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": -10,
-            "scty": 0
+            "vel": -5,
+            "acc": -10,
+            "cul": 0,
+            "ont": 0
         }
     },
     {
-        "question": "Government surveillance is necessary in the modern world.",
+        "question": "If an AI-assisted meme, game asset, or song makes me laugh or feel something, I don’t care how it was made.",
         "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": -10,
-            "scty": 0
+            "vel": 0,
+            "acc": 0,
+            "cul": 10,
+            "ont": 0
         }
     },
     {
-        "question": "The very existence of the state is a threat to our liberty.",
+        "question": "Being polite to AI matters, because we might be talking to a real mind.",
         "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 10,
-            "scty": 0
-        }
-    },
-    {
-        "question": "Regardless of political opinions, it is important to side with your country.",
-        "effect": {
-            "econ": 0,
-            "dipl": -10,
-            "govt": -10,
-            "scty": -5
-        }
-    },
-    {
-        "question": "All authority should be questioned.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 10,
-            "scty": 5
-        }
-    },
-    {
-        "question": "A hierarchical state is best.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": -10,
-            "scty": 0
-        }
-    },
-    {
-        "question": "It is important that the government follows the majority opinion, even if it is wrong.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 10,
-            "scty": 0
-        }
-    },
-    {
-        "question": "The stronger the leadership, the better.",
-        "effect": {
-            "econ": 0,
-            "dipl": -10,
-            "govt": -10,
-            "scty": 0
-        }
-    },
-    {
-        "question": "Democracy is more than a decision-making process.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 10,
-            "scty": 0
-        }
-    },
-    {
-        "question": "Environmental regulations are essential.",
-        "effect": {
-            "econ": 5,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 10
-        }
-    },
-    {
-        "question": "A better world will come from automation, science, and technology.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 10
-        }
-    },
-    {
-        "question": "Children should be educated in religious or traditional values.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": -5,
-            "scty": -10
-        }
-    },
-    {
-        "question": "Traditions are of no value on their own.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 10
-        }
-    },
-    {
-        "question": "Religion should play a role in government.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": -10,
-            "scty": -10
-        }
-    },
-    {
-        "question": "Churches should be taxed the same way other institutions are taxed.",
-        "effect": {
-            "econ": 5,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 10
-        }
-    },
-    {
-        "question": "Climate change is currently one of the greatest threats to our way of life.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 10
-        }
-    },
-    {
-        "question": "It is important that we work as a united world to combat climate change.",
-        "effect": {
-            "econ": 0,
-            "dipl": 10,
-            "govt": 0,
-            "scty": 10
-        }
-    },
-    {
-        "question": "Society was better many years ago than it is now.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 0,
-            "scty": -10
-        }
-    },
-    {
-        "question": "It is important that we maintain the traditions of our past.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 0,
-            "scty": -10
-        }
-    },
-    {
-        "question": "It is important that we think in the long term, beyond our lifespans.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 10
-        }
-    },
-    {
-        "question": "Reason is more important than maintaining our culture.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 10
-        }
-    },
-    {
-        "question": "Drug use should be legalized or decriminalized.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 10,
-            "scty": 2
-        }
-    },
-    {
-        "question": "Same-sex marriage should be legal.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 10,
-            "scty": 10
-        }
-    },
-    {
-        "question": "No cultures are superior to others.",
-        "effect": {
-            "econ": 0,
-            "dipl": 10,
-            "govt": 5,
-            "scty": 10
-        }
-    },
-    {
-        "question": "Sex outside marriage is immoral.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": -5,
-            "scty": -10
-        }
-    },
-    {
-        "question": "If we accept migrants at all, it is important that they assimilate into our culture.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": -5,
-            "scty": -10
-        }
-    },
-    {
-        "question": "Abortion should be prohibited in most or all cases.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": -10,
-            "scty": -10
-        }
-    },
-    {
-        "question": "Gun ownership should be prohibited for those without a valid reason.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": -10,
-            "scty": 0
-        }
-    },
-    {
-        "question": "I support single-payer, universal healthcare.",
-        "effect": {
-            "econ": 10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 0
-        }
-    },
-    {
-        "question": "Prostitution should be illegal.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": -10,
-            "scty": -10
-        }
-    },
-    {
-        "question": "Maintaining family values is essential.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 0,
-            "scty": -10
-        }
-    },
-    {
-        "question": "To chase progress at all costs is dangerous.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 0,
-            "scty": -10
-        }
-    },
-    {
-        "question": "Genetic modification is a force for good, even on humans.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 10
-        }
-    },
-    {
-        "question": "We should open our borders to immigration.",
-        "effect": {
-            "econ": 0,
-            "dipl": 10,
-            "govt": 10,
-            "scty": 0
-        }
-    },
-    {
-        "question": "Governments should be as concerned about foreigners as they are about their own citizens.",
-        "effect": {
-            "econ": 0,
-            "dipl": 10,
-            "govt": 0,
-            "scty": 0
-        }
-    },
-    {
-        "question": "All people - regardless of factors like culture or sexuality - should be treated equally.",
-        "effect": {
-            "econ": 10,
-            "dipl": 10,
-            "govt": 10,
-            "scty": 10
-        }
-    },
-    {
-        "question": "It is important that we further my group's goals above all others.",
-        "effect": {
-            "econ": -10,
-            "dipl": -10,
-            "govt": -10,
-            "scty": -10
+            "vel": 0,
+            "acc": 0,
+            "cul": 0,
+            "ont": 10
         }
     }
 ];

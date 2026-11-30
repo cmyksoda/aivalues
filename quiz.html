@@ -1,23 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
 <head>
+<meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,700|Roboto:400,700" rel="stylesheet">
 <link href='style.css' rel='stylesheet' type='text/css'>
-<title>8values Quiz</title>
-<link rel="icon" type="x-icon" href="icon.png">
-<link rel="shortcut icon" type="x-icon" href="icon.png">
-<meta charset="utf-8">
-<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
-<script>
-  (adsbygoogle = window.adsbygoogle || []).push({
-    google_ad_client: "ca-pub-6511426299019766",
-    enable_page_level_ads: true
-  });
-</script>
+<title>AIvalues Quiz</title>
+<link rel="icon" type="image/svg+xml" href="icon.svg">
 </head>
 <body>
 <script type="application/javascript"
         src="questions.js">
 </script>
-<h1>8values</h1>
+<h1>AIvalues</h1>
+<h2 id="twitplug">by <a href="https://x.com/cmyksoda">@cmyksoda</a></h2>
 <hr>
 <h2 style="text-align:center;" id="question-number">Loading...</h2>
 <p class="question" id="question-text"></p>
@@ -28,39 +23,23 @@
 <button class="button stronglyDisagree" onclick="next_question(-1.0)">Strongly Disagree</button> <br>
 <button class="small_button" onclick="prev_question()" id="back_button">Back</button>
 <button class="small_button_off" id="back_button_off">Back</button><br>
+<button class="small_button dev_button" id="dev_button"
+        onclick="skip_to_results()">Skip to results (dev)</button>
 
-<!-- Website visit statistics - no personal information is collected! -->
-<script type="text/javascript">
-var sc_project=11325211;
-var sc_invisible=1;
-var sc_security="fd9f0659";
-var scJsHost = (("https:" == document.location.protocol) ?
-"https://secure." : "http://www.");
-document.write("<sc"+"ript type='text/javascript' src='" +
-scJsHost+
-"statcounter.com/counter/counter.js'></"+"script>");
-</script>
-<noscript><div class="statcounter"><a title="web stats"
-href="http://statcounter.com/" target="_blank"><img
-class="statcounter"
-src="//c.statcounter.com/11325211/0/fd9f0659/1/" alt="web
-stats"></a></div></noscript>
-
-<!-- JavaScript for the test itself -->
 <script>
-    var max_econ, max_dipl, max_govt, max_scty; // Max possible scores
-    max_econ = max_dipl = max_govt = max_scty = 0;
-    let econ_array = new Array(questions.length);
-    let dipl_array = new Array(questions.length);
-    let govt_array = new Array(questions.length);
-    let scty_array = new Array(questions.length);
+    var max_vel, max_acc, max_cul, max_ont; // Max possible scores
+    max_vel = max_acc = max_cul = max_ont = 0;
+    let vel_array = new Array(questions.length);
+    let acc_array = new Array(questions.length);
+    let cul_array = new Array(questions.length);
+    let ont_array = new Array(questions.length);
     var qn = 0; // Question number
     init_question();
     for (var i = 0; i < questions.length; i++) {
-        max_econ += Math.abs(questions[i].effect.econ)
-        max_dipl += Math.abs(questions[i].effect.dipl)
-        max_govt += Math.abs(questions[i].effect.govt)
-        max_scty += Math.abs(questions[i].effect.scty)
+        max_vel += Math.abs(questions[i].effect.vel)
+        max_acc += Math.abs(questions[i].effect.acc)
+        max_cul += Math.abs(questions[i].effect.cul)
+        max_ont += Math.abs(questions[i].effect.ont)
     }
     function init_question() {
         document.getElementById("question-text").innerHTML = questions[qn].question;
@@ -76,10 +55,10 @@ stats"></a></div></noscript>
     }
 
     function next_question(mult) {
-        econ_array[qn] = mult*questions[qn].effect.econ
-        dipl_array[qn] = mult*questions[qn].effect.dipl
-        govt_array[qn] = mult*questions[qn].effect.govt
-        scty_array[qn] = mult*questions[qn].effect.scty
+        vel_array[qn] = mult*questions[qn].effect.vel
+        acc_array[qn] = mult*questions[qn].effect.acc
+        cul_array[qn] = mult*questions[qn].effect.cul
+        ont_array[qn] = mult*questions[qn].effect.ont
         qn++;
         if (qn < questions.length) {
             init_question();
@@ -96,20 +75,33 @@ stats"></a></div></noscript>
         init_question();
     }
 
+    // Shown from a file, localhost or the shelf bundle (about:srcdoc), never on the live site
+    if (["", "localhost", "127.0.0.1"].includes(location.hostname)) {
+        document.getElementById("dev_button").style.display = 'block';
+    }
+
+    function skip_to_results() {
+        var answers = [1.0, 0.5, 0.0, -0.5, -1.0]
+        while (qn < questions.length) {
+            next_question(answers[Math.floor(Math.random() * answers.length)])
+        }
+    }
+
     function calc_score(score,max) {
         return (100*(max+score)/(2*max)).toFixed(1)
     }
 
     function results() {
-        let final_econ = econ_array.reduce((a, b) => a + b, 0)
-        let final_dipl = dipl_array.reduce((a, b) => a + b, 0)
-        let final_govt = govt_array.reduce((a, b) => a + b, 0)
-        let final_scty = scty_array.reduce((a, b) => a + b, 0)
+        let final_vel = vel_array.reduce((a, b) => a + b, 0)
+        let final_acc = acc_array.reduce((a, b) => a + b, 0)
+        let final_cul = cul_array.reduce((a, b) => a + b, 0)
+        let final_ont = ont_array.reduce((a, b) => a + b, 0)
         location.href = `results.html`
-            + `?e=${calc_score(final_econ,max_econ)}`
-            + `&d=${calc_score(final_dipl,max_dipl)}`
-            + `&g=${calc_score(final_govt,max_govt)}`
-            + `&s=${calc_score(final_scty,max_scty)}`
+            + `?v=${calc_score(final_vel,max_vel)}`
+            + `&a=${calc_score(final_acc,max_acc)}`
+            + `&c=${calc_score(final_cul,max_cul)}`
+            + `&o=${calc_score(final_ont,max_ont)}`
     }
 </script>
 </body>
+</html>

@@ -1,2 +1,2 @@
-# 8values.github.io
-The 8values Political Quiz measures individuals' political values, including Equality, Nation, Liberty, Tradition, Markets, World, Authority, and Progress.
+# aivalues
+The AIvalues Quiz measures individuals' AI values, including Accelerate, Localhost, Synth, Sentient, P(doom), Cloud, Soul, and Stochastic.

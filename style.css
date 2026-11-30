@@ -66,6 +66,18 @@ h1 {
     margin-top: 0pt;
     margin-bottom: 0pt;
 }
+#twitplug {
+  color: #333333;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 28pt;
+  text-align: center;
+  line-height: 28pt;
+  margin-top: 0pt;
+  margin-bottom: 10pt;
+}
+#twitplug a {
+  color: inherit;
+}
 h2 {
     color: #333333;
     font-family: 'Montserrat', sans-serif;
@@ -73,10 +85,6 @@ h2 {
     line-height: 36pt;
     margin-top: 12pt;
     margin-bottom: 10pt;
-}
-li {
-    font-size: 16pt;
-    text-indent: 16pt;
 }
 a {
     font-family: inherit;
@@ -118,7 +126,6 @@ div.axis_name {
 .spacer > div{
     margin-top: 10px;
     display: inline-block;
-    *display: inline; /* For IE7 */
     text-align: center;
 }
 .button {
@@ -225,45 +232,49 @@ div.text-wrapper {
     color: #222222;
     display: inline-block;
 }
-div.equality {
-    background-color: #f44336;
+div.accelerate {
+    background-color: #00acc1;
     text-align: left;
     border-right-style: solid;
 }
-div.wealth {
-    background-color: #00897b;
+div.pdoom {
+    background-color: #e53935;
     text-align: right;
     border-left-style: solid;
 }
-div.liberty {
-    background-color: #ffeb3b;
+div.localhost {
+    background-color: #fb8c00;
     text-align: left;
     border-right-style: solid;
 }
-div.authority {
-    background-color: #3f51b5;
+div.cloud {
+    background-color: #5e35b1;
     text-align: right;
     border-left-style: solid;
 }
-div.peace {
-    background-color: #03a9f4;
-    text-align: right;
-    border-left-style: solid;
-}
-div.might {
-    background-color: #ff9800;
+div.synth {
+    background-color: #d81b60;
     text-align: left;
     border-right-style: solid;
 }
-div.progress {
-    background-color: #9c27b0;
+div.soul {
+    background-color: #2e7d32;
     text-align: right;
     border-left-style: solid;
 }
-div.tradition {
-    background-color: #8bc34a;
+div.sentient {
+    background-color: #8e24aa;
     text-align: left;
     border-right-style: solid;
+}
+div.stochastic {
+    background-color: #546e7a;
+    text-align: right;
+    border-left-style: solid;
+}
+div.cloud div.text-wrapper, div.synth div.text-wrapper, div.soul div.text-wrapper,
+div.sentient div.text-wrapper, div.stochastic div.text-wrapper {
+    color: #ffffff;
 }
 span.weight-300 {
     font-weight: 300;
@@ -282,4 +293,28 @@ span.weight-300 {
     margin: 8pt;
     margin-left: auto;
     margin-right: auto;
+}
+#share-button svg {
+    width: 0.85em;
+    height: 0.85em;
+    vertical-align: -0.08em;
+    margin-right: 0.35em;
+}
+.back {
+    background: #333333;
+}
+.back:hover, .back:focus {
+    background: #222222;
+}
+.dev_button {
+    display: none;
+    width: fit-content;
+    margin-top: 12pt;
+    padding: 6pt 14pt;
+    background: transparent;
+    color: #555555;
+    border: 2px dashed #888888;
+}
+.dev_button:hover, .dev_button:focus {
+    background: #cccccc;
 }
